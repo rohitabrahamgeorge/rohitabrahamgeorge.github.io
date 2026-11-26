@@ -6,6 +6,7 @@ Projects are grouped by category, each running live, each linked to its reposito
 
 | Category | Page |
 | --- | --- |
+| Case Studies | [/content-repurposing/](https://rohitabrahamgeorge.github.io/content-repurposing/) |
 | Website Projects | [/websites/](https://rohitabrahamgeorge.github.io/websites/) |
 | Claude Skills | [/#skills](https://rohitabrahamgeorge.github.io/#skills) |
 
